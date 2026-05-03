@@ -1,0 +1,18 @@
+{
+	"geode": "5.6.1",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "speerblox.menu-info",
+	"name": "Menu Info",
+	"version": "v1.0.1",
+	"developer": "SpeerBlox",
+	"description": "Learn more about what things do in the menu.",
+   
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
